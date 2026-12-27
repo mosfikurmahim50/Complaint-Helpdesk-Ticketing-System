@@ -1,0 +1,20 @@
+:root{--bg:#eef2f6;--card:#fff;--ink:#16233b;--mut:#5d6b82;--line:#d6dee8;--acc:#0b6e75;--side:#14213d;--bad:#c0362c}
+.dark{--bg:#0f1725;--card:#18233a;--ink:#e6edf7;--mut:#9aa9c0;--line:#2c3a55;--acc:#2aa6ad;--side:#0a101c;--bad:#ff7b6e}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,"Noto Sans Bengali",sans-serif;background:var(--bg);color:var(--ink)}
+.shell{display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+nav{background:var(--side);color:#fff;padding:20px 14px;display:flex;flex-direction:column;gap:4px}
+nav a{color:#fff;text-decoration:none;padding:9px 12px;border-radius:6px}nav a.on,nav a:hover{background:#ffffff1f}
+main{padding:24px;min-width:0}h1{margin:0 0 16px;font-size:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.grid b{display:block;font-size:30px}
+input,select,textarea,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 10px;max-width:100%}
+button{cursor:pointer;background:var(--acc);border-color:var(--acc);color:#fff}button.alt{background:none;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+form.stack{display:grid;gap:10px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ticket{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;text-decoration:none;color:inherit;border-left:8px dashed var(--mut)}
+.Medium{border-left-color:var(--acc)!important}.High{border-left-color:#d98a00!important}.Urgent{border-left-color:var(--bad)!important}
+.late{background:color-mix(in srgb,var(--bad) 12%,var(--card))}small,.mut{color:var(--mut)}
+.bar{display:grid;grid-template-columns:110px 1fr 30px;gap:8px;margin:6px 0}.bar i{background:var(--acc);border-radius:3px}
+img{max-width:100%}.login{max-width:400px;margin:6vh auto;padding:0 14px}
+#toast{position:fixed;bottom:16px;right:16px;background:var(--side);color:#fff;padding:10px 16px;border-radius:8px;display:none}
+@media(max-width:700px){.shell{grid-template-columns:1fr}nav{flex-direction:row;flex-wrap:wrap}}
